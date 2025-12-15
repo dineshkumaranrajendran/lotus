@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotus Beauty Parlour | Salem</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <h1>Lotus</h1>
+                <span>Beauty Parlour</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="btn btn-primary" id="bookNowBtn">Book Appointment</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- App Root for Dynamic Content -->
+    <main id="app">
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Experience Radiance</h1>
+                <p>Premium beauty services at our parlor or your home in Salem.</p>
+                <button class="btn btn-primary" onclick="openBookingModal()">Book Appointment</button>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding">
+            <div class="container about-container">
+                <div class="about-text">
+                    <h2>About Lotus Beauty Parlour</h2>
+                    <p>Located in Salem, we specialize in bridal makeup, advanced hair treatments, and rejuvenating spa
+                        services. Whether you choose to visit our elegant parlor or prefer the comfort of your home, our
+                        experts ensure you look and feel your best.</p>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> Certified Experts</li>
+                        <li><i class="ph ph-check-circle"></i> Premium Products</li>
+                        <li><i class="ph ph-check-circle"></i> Home Services Available</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <!-- Placeholder for an elegant image -->
+                    <div class="img-placeholder">
+                        <i class="ph ph-sparkle"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Services</h2>
+                    <p>Curated treatments for Hair, Skin, and Bridal needs.</p>
+                </div>
+                <div id="services-grid" class="services-grid">
+                    <!-- JS will populate this -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Modal -->
+        <div id="bookingModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeBookingModal()">&times;</span>
+                <h2>Book Appointment</h2>
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label>Select Service</label>
+                        <select id="serviceSelect" required></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" id="dateInput" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Time</label>
+                        <input type="time" id="timeInput" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Location Type</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="locationType" value="Parlor" checked> Parlor Visit</label>
+                            <label><input type="radio" name="locationType" value="Home Service"> Home Service</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="nameInput" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="phoneInput" required placeholder="9876543210">
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Confirm
+                        Booking</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Lotus Beauty Parlour. All rights reserved.</p>
+            <p>Salem, Tamil Nadu</p>
+            <br>
+            <a href="admin.html" style="font-size: 0.8rem; opacity: 0.7; color: #fff;">Owner Login</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Firebase Compat SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
