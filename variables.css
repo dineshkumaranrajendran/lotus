@@ -1,0 +1,31 @@
+:root {
+  /* Colors */
+  --color-primary: #9F4258; /* Deep Lotus Pink */
+  --color-primary-light: #C77589;
+  --color-secondary: #D4AF37; /* Gold */
+  --color-bg-light: #FDF2F5; /* Soft Blush */
+  --color-bg-white: #FFFFFF;
+  --color-text-dark: #2C2C2C; /* Dark Charcoal */
+  --color-text-light: #5A5A5A;
+  --color-border: #E0E0E0;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 16px rgba(0,0,0,0.15);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
